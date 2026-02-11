@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to my dearest valentine 💌</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #ffdde1 0%, #f9cfd8 40%, #ffb6c1 100%);
+            font-family: 'Quicksand', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+       
+        body::before {
+            content: "❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            font-size: 28px;
+            color: rgba(255, 120, 140, 0.12);
+            white-space: pre-wrap;
+            line-height: 2.2;
+            letter-spacing: 30px;
+            pointer-events: none;
+            animation: float 50s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0.3; }
+            50% { transform: translateY(-30px) rotate(5deg); opacity: 0.5; }
+            100% { transform: translateY(0) rotate(-5deg); opacity: 0.3; }
+        }
+
+        .card {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 250, 240, 0.7);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-radius: 48px 48px 48px 48px;
+            box-shadow: 0 30px 50px rgba(190, 70, 90, 0.25),
+                        0 0 0 2px rgba(255, 245, 245, 0.6) inset,
+                        0 0 0 4px rgba(255, 220, 240, 0.3) inset;
+            padding: 2.5rem 2rem;
+            position: relative;
+            z-index: 10;
+            border: 1px solid rgba(255, 200, 220, 0.6);
+            transition: all 0.3s ease;
+        }
+
+        .header-emoji {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            font-size: 3rem;
+            filter: drop-shadow(0 8px 10px rgba(255, 80, 120, 0.3));
+            margin-bottom: 0.75rem;
+        }
+
+        h1 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            color: #9f2b4b;
+            text-align: center;
+            letter-spacing: -0.5px;
+            text-shadow: 2px 2px 0 #ffe3e8, 4px 4px 0 rgba(255, 170, 200, 0.5);
+            margin-bottom: 0.75rem;
+            word-break: break-word;
+        }
+
+        .sub {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #b3405a;
+            background: rgba(255, 235, 245, 0.7);
+            padding: 0.6rem 1.2rem;
+            border-radius: 60px;
+            display: inline-block;
+            margin: 0 auto 1.8rem;
+            backdrop-filter: blur(4px);
+            box-shadow: 0 4px 10px #ffb6c1;
+            border: 1px solid #fff3f5;
+        }
+
+        .love-meter {
+            background: rgba(255, 220, 240, 0.7);
+            border-radius: 100px;
+            padding: 1rem 1.8rem;
+            margin: 1.8rem 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border: 2px dashed #ff8095;
+            box-shadow: 0 0 0 3px #ffe6ec;
+        }
+
+        .love-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #a12c4a;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .heart-progress {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        #heartFill {
+            font-size: 2.2rem;
+            letter-spacing: 8px;
+            color: #ff4d6d;
+            text-shadow: 0 0 15px #ffb3c6;
+            transition: 0.2s;
+        }
+
+        button {
+            background: #ff8caa;
+            border: none;
+            border-radius: 50px;
+            padding: 0.8rem 1.8rem;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            box-shadow: 0 10px 0 #b34e5e, 0 6px 18px rgba(200, 60, 80, 0.5);
+            transition: 0.07s ease;
+            border: 2px solid #fff4f7;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        button:active {
+            transform: translateY(8px);
+            box-shadow: 0 2px 0 #9a3b48, 0 12px 22px #ff99aa;
+        }
+
+        button i {
+            font-size: 1.5rem;
+        }
+
+        .message-box {
+            background: rgba(255, 245, 250, 0.9);
+            padding: 1.8rem 2rem;
+            border-radius: 36px;
+            margin: 2.2rem 0 1.8rem;
+            border: 2px solid white;
+            box-shadow: 0 8px 0 #e67a8f, 0 20px 30px rgba(230, 100, 130, 0.2);
+        }
+
+        .message-box p {
+            font-size: 1.55rem;
+            font-weight: 600;
+            color: #531d2b;
+            line-height: 1.4;
+            text-align: center;
+        }
+
+        .message-box span {
+            background: linear-gradient(45deg, #ff99aa, #ffb3c6);
+            padding: 0.2rem 0.7rem;
+            border-radius: 30px;
+            color: #5e1e2c;
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin: 1.5rem 0 1rem;
+            flex-wrap: wrap;
+        }
+
+        .heart-icon {
+            font-size: 2.7rem;
+            transition: 0.2s;
+            filter: drop-shadow(0 6px 6px #ff9aab);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .signature {
+            text-align: right;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #b23b56;
+            margin-top: 1.2rem;
+            border-top: 2px dotted #ff8da1;
+            padding-top: 1.2rem;
+            font-style: italic;
+        }
+
+        .btn-small {
+            background: #ffb6c9;
+            box-shadow: 0 5px 0 #b35e6e;
+            padding: 0.5rem 1.2rem;
+            font-size: 1rem;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 0.8rem;
+        }
+
+       
+        @media (max-width: 550px) {
+            .card { padding: 1.8rem; }
+            h1 { font-size: 2rem; }
+            .love-meter { flex-direction: column; align-items: start; gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+       
+        <div class="header-emoji">
+            <span>💗</span>
+            <span>💘</span>
+            <span>💖</span>
+            <span>💕</span>
+            <span>💓</span>
+        </div>
+
+      
+        <h1>happy valentine's day</h1>
+        <div style="text-align: center;">
+            <span class="sub">to my one & only 🩷</span>
+        </div>
+
+        <div class="love-meter">
+            <span class="love-text">
+                <span>💝</span> love level
+            </span>
+            <div class="heart-progress">
+                <span id="heartFill" style="font-size: 2.3rem;">❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️</span>
+                <button id="loveBoostBtn" style="padding: 0.6rem 1.4rem;" aria-label="add more love">➕ boost</button>
+            </div>
+        </div>
+
+        
+        <div class="message-box" id="valentineMessageBox">
+            <p id="dynamicMessage">
+                <span>💌</span> you make my heart so full. <br> 
+                every day with you is valentine’s. <span>💌</span>
+            </p>
+        </div>
+
+        
+        <div style="display: flex; justify-content: center; margin-bottom: 0.4rem;">
+            <button id="changeMessageBtn" class="btn-small" style="background: #d9697a;">
+                <span>✨</span> another love note <span>✨</span>
+            </button>
+        </div>
+
+       
+        <div class="gallery">
+            <span class="heart-icon">🐻‍❄️🤍</span>
+            <span class="heart-icon">🌸🌷</span>
+            <span class="heart-icon">💞🐰</span>
+            <span class="heart-icon">🍓🧁</span>
+        </div>
+
+        
+        <div class="signature">
+            forever yours,<br> your valentine 🌹
+        </div>
+        
+        
+        <div class="footer">
+            <span style="font-size: 1.2rem; opacity: 0.8;">feb 14 💋</span>
+            <span style="font-size: 1.3rem;" id="hintSpan">❤️🧡💛💚💙💜</span>
+        </div>
+    </div>
+
+  
+    <script>
+        (function() {
+            "use strict";
+
+    
+            let loveHearts = document.getElementById('heartFill');
+            const boostBtn = document.getElementById('loveBoostBtn');
+            
+            
+            let currentHeartString = '❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️'; 
+           
+            let heartCount = 10;
+
+           
+            function updateHearts() {
+                loveHearts.textContent = currentHeartString;
+                
+                loveHearts.style.transform = 'scale(1.1)';
+                setTimeout(() => { loveHearts.style.transform = 'scale(1)'; }, 150);
+            }
+
+            boostBtn.addEventListener('click', function() {
+                if (heartCount < 20) {
+                    heartCount++;
+                    currentHeartString += '❤️'; 
+                    updateHearts();
+                } else {
+                 
+                    loveHearts.style.textShadow = '0 0 25px hotpink, 0 0 45px red';
+                    loveHearts.style.color = '#ff1a4f';
+                    setTimeout(() => {
+                        loveHearts.style.textShadow = '0 0 15px #ffb3c6';
+                        loveHearts.style.color = '#ff4d6d';
+                    }, 500);
+                    
+                   
+                    const msg = document.getElementById('dynamicMessage');
+                    msg.innerHTML = `<span>💥</span> infinite love overload! still only you. <span>💥</span>`;
+                }
+            });
+
+            
+           
+                const messageEl = document.getElementById('dynamicMessage');
+                const changeBtn = document.getElementById('changeMessageBtn');
+
+                const loveNotes = [
+                '🌹 you’re the valentine of my heart, forever and always. 🌹',
+                '💋 ကလေးမလေးရေနေ့တိုင်းတစ်နေ့ထပ်တစ်နေ့ပိုပိုပြီးချစ်သွားမယ် 🎶',
+                '☁️ ကိုကိုရကောင်မလေးရေကိုကိုးနှလုံးသားလေးရေ ☁️',
+                '🍫 ကလေးမကလေးကိုချောကလပ်တွေလဲဝယ်ကြွေးမယ် 🍬',
+                '✨ ကိုကိုးကလေးမလေးးကိုအရမ်းချစ်တယ် ✨',
+                '🌸 ကလေးမလေးးဒီနေ့ကကိုကိုလုပ်ပေးနိုင်တဲ့ဘက်ကနေပေးတဲ့ကလေးလေးအတွက်လက်ဆောင်ပါခဗျ 🌸',
+                '💞 ကိုကိုးနှလုံးသားလေးအရမ်းမြတ်နိုးတယ် 💞',
+                '🐻 thank you for being my home. i love you. 🐻',
+                '💌 i cant lose you,OOOOOOOOOMWAHHHHHHHH 💌',
+                '🌟 RBWRRRRRR My Baybe Cheryyy Layyy 🌟',
+];
+
+let noteIndex = 0;
+
+function showNextLoveNote() {
+    // display current note
+    messageEl.innerHTML = `<span>💗</span> ${loveNotes[noteIndex]} <span>💗</span>`;
+    
+    // move to next note, loop back to start when reaching the end
+    noteIndex++;
+    if (noteIndex >= loveNotes.length) {
+        noteIndex = 0;
+    }
+}
+
+// initial message (first note)
+showNextLoveNote(); // this will show index 0
+
+// click to go to NEXT note in sequence
+changeBtn.addEventListener('click', function() {
+    showNextLoveNote();
+    
+    // heart burst animation (optional)
+    const hearts = document.querySelectorAll('.heart-icon');
+    hearts.forEach((el, idx) => {
+        setTimeout(() => {
+            el.style.transform = 'scale(1.3)';
+            setTimeout(() => { el.style.transform = 'scale(1)'; }, 200);
+        }, idx * 40);
+    });
+});
+
+           
+            const hint = document.getElementById('hintSpan');
+            hint.addEventListener('mouseenter', function() {
+                hint.textContent = 'you are my everything 💕';
+                hint.style.fontSize = '1.6rem';
+                hint.style.transition = '0.2s';
+            });
+            hint.addEventListener('mouseleave', function() {
+                hint.textContent = '❤️🧡💛💚💙💜';
+                hint.style.fontSize = '1.3rem';
+            });
+
+            
+            const icons = document.querySelectorAll('.heart-icon');
+            icons.forEach((icon, i) => {
+                icon.addEventListener('click', function(e) {
+                    
+                    const newHeart = document.createElement('span');
+                    newHeart.textContent = '💖';
+                    newHeart.style.position = 'absolute';
+                    newHeart.style.left = e.pageX + 'px';
+                    newHeart.style.top = e.pageY + 'px';
+                    newHeart.style.fontSize = '2.8rem';
+                    newHeart.style.pointerEvents = 'none';
+                    newHeart.style.zIndex = '999';
+                    newHeart.style.animation = 'pulse 1s ease-out';
+                    document.body.appendChild(newHeart);
+                    setTimeout(() => { newHeart.remove(); }, 900);
+                    
+                    
+                    messageEl.innerHTML = `<span>💘</span> you stole my heart completely! <span>💘</span>`;
+                    setTimeout(() => {
+                        setRandomLoveNote(); //
+                    }, 2800);
+                });
+            });
+
+            
+           
+            function checkLoveLevel() {
+                
+                
+            }
+
+            
+            const originalBoostHandler = boostBtn.click; 
+            boostBtn.addEventListener('click', function loveMessage() {
+                if (heartCount === 15) {
+                    messageEl.innerHTML = `<span>💞</span> half moon to full heart! love you 15/10 <span>💞</span>`;
+                } else if (heartCount === 20) {
+                    messageEl.innerHTML = `<span>🏆</span> MAXIMUM LOVE ACHIEVED. you own my heart. <span>🏆</span>`;
+                } else if (heartCount === 5) {
+                    messageEl.innerHTML = `<span>🌱</span> love growing... just like us <span>🌱</span>`;
+                }
+            });
+
+            
+            const title = document.querySelector('h1');
+            title.addEventListener('dblclick', function() {
+                alert('💘 i love you! 💘');
+                
+                currentHeartString = '❤️'.repeat(200);
+                heartCount = 20;
+                updateHearts();
+                messageEl.innerHTML = `<span>👑</span> queen of my heart. forever. <span>👑</span>`;
+            });
+
+            
+            console.log("valentine website loaded with love");
+
+           
+            loveHearts.textContent = '❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️';
+        })();
+    </script>
+
+    
+    <style>
+        /* for the absolute burst hearts */
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(0.5); }
+            100% { opacity: 0; transform: scale(2.5); }
+        }
+        /* additional love */
+        .card:hover {
+            box-shadow: 0 40px 60px rgba(200, 90, 110, 0.4), 0 0 0 4px rgba(255, 230, 240, 0.8) inset;
+        }
+        ::selection {
+            background: #ffb7c5;
+            color: #4f1d2a;
+        }
+    </style>
+</body>
+</html>
